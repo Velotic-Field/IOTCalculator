@@ -2,7 +2,10 @@
 
 # Overview 
 
-TBD
+This guide represents an overview of many of the resources and costs necessary to create and deploy an enterprise-grade IOT solution. 
+Asset Monitoring and Utilization (AMU) is used for the purposes of this calculator as the target use case, to demonstrate specific requirements.
+
+Note that your deployment may be more or less complex, depending on several factors. This guide presented as a generic overview using standard conditions.
 
 <!-- VELOTIC-LEGAL-START (INTERIM) -->
 ### Disclaimer
